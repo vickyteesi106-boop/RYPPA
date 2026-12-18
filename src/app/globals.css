@@ -1,0 +1,306 @@
+@import "tailwindcss";
+
+/* RYPA design tokens. Change the brand identity here, not in components. */
+:root {
+  --bg: #f4f3ed;
+  --bg-raised: #faf9f4;
+  --surface: #ffffff;
+  --surface-2: #edeEE6;
+  --surface-3: #e1e5d9;
+
+  --ink: #17231c;
+  --ink-muted: #526157;
+  --ink-subtle: #6c7a6f;
+
+  --line: rgb(23 35 28 / 0.14);
+  --line-strong: rgb(23 35 28 / 0.3);
+  --control-line: rgb(23 35 28 / 0.42);
+
+  --forest: #173d2b;
+  --forest-deep: #102c1f;
+  --forest-soft: #e4ede4;
+  --sage: #6f8a6a;
+  --ochre: #b5873a;
+  --ochre-soft: #f5ebd8;
+
+  --focus: #2f6b4f;
+  --danger: #9b3b2e;
+  --danger-soft: #f8e9e5;
+  --danger-line: #e3b9b1;
+  --success: #2f6b4f;
+  --success-soft: #e6f0e7;
+  --success-line: #b4d5bd;
+  --warning: #8a5a00;
+  --warning-soft: #fbf1dc;
+
+  --panel: #122a1f;
+  --on-panel: #f4f3ed;
+  --on-panel-muted: #b7c6b8;
+  --on-panel-line: rgb(244 243 237 / 0.18);
+
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+
+  --shadow-soft: 0 1px 2px rgb(23 35 28 / 0.05), 0 28px 70px -52px rgb(23 35 28 / 0.45);
+
+  --container: 1320px;
+  --gutter: 24px;
+  --section-space: 96px;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-raised: var(--bg-raised);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-subtle: var(--ink-subtle);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-control-line: var(--control-line);
+  --color-forest: var(--forest);
+  --color-forest-deep: var(--forest-deep);
+  --color-forest-soft: var(--forest-soft);
+  --color-sage: var(--sage);
+  --color-ochre: var(--ochre);
+  --color-ochre-soft: var(--ochre-soft);
+  --color-focus: var(--focus);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-danger-line: var(--danger-line);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-success-line: var(--success-line);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-panel: var(--panel);
+  --color-on-panel: var(--on-panel);
+  --color-on-panel-muted: var(--on-panel-muted);
+  --color-on-panel-line: var(--on-panel-line);
+  --font-sans: var(--font-geist);
+  --font-mono: var(--font-plex-mono);
+  --radius-xs: var(--radius-xs);
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --shadow-soft: var(--shadow-soft);
+}
+
+@layer base {
+  * {
+    border-color: var(--line);
+  }
+
+  html {
+    background: var(--bg);
+    color: var(--ink);
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-geist), "Segoe UI", system-ui, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background: var(--forest);
+    color: var(--bg);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 3px;
+    border-radius: var(--radius-xs);
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+  }
+}
+
+@layer utilities {
+  .container-page {
+    width: 100%;
+    max-width: var(--container);
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+  }
+
+  @media (min-width: 768px) {
+    .container-page {
+      padding-inline: 40px;
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .container-page {
+      padding-inline: 80px;
+    }
+  }
+
+  .section-space {
+    padding-block: var(--section-space);
+  }
+
+  @media (min-width: 768px) {
+    .section-space {
+      padding-block: 128px;
+    }
+  }
+
+  .eyebrow {
+    font-family: var(--font-plex-mono), ui-monospace, monospace;
+    font-size: 0.6875rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    line-height: 1.4;
+    text-transform: uppercase;
+    color: var(--forest);
+  }
+
+  .eyebrow-light {
+    color: var(--on-panel-muted);
+  }
+
+  .display-title {
+    font-size: clamp(2.625rem, 6.2vw, 5.25rem);
+    line-height: 1.08;
+    letter-spacing: -0.048em;
+    font-weight: 600;
+  }
+
+  .section-title {
+    font-size: clamp(2rem, 4vw, 3.375rem);
+    line-height: 1.12;
+    letter-spacing: -0.042em;
+  }
+
+  .subtitle {
+    font-size: clamp(1.125rem, 1.8vw, 1.375rem);
+    line-height: 1.5;
+    letter-spacing: -0.018em;
+  }
+
+  .hairline {
+    border-top: 1px solid var(--line);
+  }
+
+  .grid-lines {
+    background-image:
+      linear-gradient(to right, rgb(23 35 28 / 0.045) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(23 35 28 / 0.045) 1px, transparent 1px);
+    background-size: 72px 72px;
+  }
+
+  .link-underline {
+    position: relative;
+    text-decoration: none;
+  }
+
+  .link-underline::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -2px;
+    height: 1px;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 180ms ease;
+  }
+
+  .link-underline:hover::after,
+  .link-underline:focus-visible::after {
+    transform: scaleX(1);
+  }
+
+  .prose-site {
+    max-width: 68ch;
+    color: var(--ink-muted);
+  }
+
+  .prose-site h2 {
+    color: var(--ink);
+    font-size: 1.5rem;
+    margin-top: 2.75rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .prose-site h3 {
+    color: var(--ink);
+    font-size: 1.125rem;
+    margin-top: 2rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .prose-site p,
+  .prose-site ul {
+    margin-bottom: 1rem;
+  }
+
+  .prose-site ul {
+    padding-left: 1.25rem;
+    list-style: disc;
+  }
+
+  .prose-site li {
+    margin-bottom: 0.5rem;
+  }
+
+  .prose-site strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .sr-only-focusable:not(:focus):not(:focus-within) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
