@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import "./globals.css";
 import { SiteHeader } from "@/components/navigation/site-header";
 import { SiteFooter } from "@/components/navigation/site-footer";
+import { ThemeScript } from "@/components/theme/theme-script";
 import { site } from "@/lib/site";
 
 const geist = localFont({
@@ -55,9 +56,14 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      data-theme="light"
       data-scroll-behavior="smooth"
+      suppressHydrationWarning
       className={`${geist.variable} ${plexMono.variable}`}
     >
+      <head>
+        <ThemeScript />
+      </head>
       <body>
         <a href="#main" className="sr-only-focusable fixed left-4 top-4 z-[100] bg-forest px-4 py-2 text-sm text-bg">
           Skip to content

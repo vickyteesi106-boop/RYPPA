@@ -1,54 +1,121 @@
 @import "tailwindcss";
 
 /* RYPA design tokens. Change the brand identity here, not in components. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
 :root {
-  --bg: #f3eee2;
-  --bg-raised: #faf6ee;
-  --surface: #fffaf1;
-  --surface-2: #ebe2cf;
-  --surface-3: #ddd0b3;
+  color-scheme: light;
 
-  --ink: #1a2b1f;
-  --ink-muted: #4b5e4d;
-  --ink-subtle: #687767;
+  --bg: #ffffff;
+  --bg-raised: #fbfcfa;
+  --surface: #ffffff;
+  --surface-2: #f1f5ef;
+  --surface-3: #e4ebe2;
 
-  --line: rgb(45 58 38 / 0.18);
-  --line-strong: rgb(45 58 38 / 0.36);
-  --control-line: rgb(45 58 38 / 0.46);
+  --ink: #15251b;
+  --ink-muted: #4b5e50;
+  --ink-subtle: #6b7b6d;
 
-  --forest: #1f5a35;
-  --forest-deep: #143d25;
-  --forest-soft: #dde9d8;
-  --sage: #6f8a58;
-  --ochre: #d39a2a;
-  --ochre-soft: #f7e8c8;
+  --line: rgb(24 52 33 / 0.14);
+  --line-strong: rgb(24 52 33 / 0.3);
+  --control-line: rgb(24 52 33 / 0.44);
+
+  --forest: #176b3a;
+  --forest-deep: #0e4d29;
+  --forest-soft: #e9f3e9;
+  --sage: #588666;
+  --ochre: #9c650d;
+  --ochre-soft: #fff4da;
   --soil: #7a4b2f;
 
-  --focus: #2a7a52;
+  --focus: #1a7447;
   --danger: #9b3b2e;
-  --danger-soft: #f8e9e5;
-  --danger-line: #e3b9b1;
-  --success: #2f6b4f;
-  --success-soft: #e6f0e7;
-  --success-line: #b4d5bd;
+  --danger-soft: #fff0ec;
+  --danger-line: #e6b8af;
+  --success: #276c4a;
+  --success-soft: #e8f4ea;
+  --success-line: #aed2b6;
   --warning: #8a5a00;
-  --warning-soft: #fbf1dc;
+  --warning-soft: #fff5dd;
+  --warning-line: #e2c178;
 
-  --panel: #163a26;
-  --on-panel: #f6f1e6;
-  --on-panel-muted: #c9d6bf;
-  --on-panel-line: rgb(246 241 230 / 0.2);
+  --panel: #103a24;
+  --on-panel: #f7fbef;
+  --on-panel-muted: #cbdcc6;
+  --on-panel-line: rgb(247 251 239 / 0.2);
+  --panel-card: #1b4d31;
+  --soft-panel: #e9f3e9;
+
+  --image-frame: #e4ebe2;
+  --image-outline: rgb(21 37 27 / 0.12);
+  --image-caption: rgb(12 30 19 / 0.76);
+  --on-image: #f8fbf4;
+  --on-image-muted: #ded3b5;
+  --grid-line: rgb(23 107 58 / 0.05);
 
   --radius-xs: 2px;
   --radius-sm: 4px;
   --radius-md: 6px;
   --radius-lg: 10px;
 
-  --shadow-soft: 0 1px 2px rgb(26 43 31 / 0.06), 0 28px 70px -52px rgb(26 43 31 / 0.42);
+  --shadow-soft: 0 1px 2px rgb(21 37 27 / 0.06), 0 28px 70px -52px rgb(21 37 27 / 0.42);
 
   --container: 1320px;
   --gutter: 24px;
   --section-space: 96px;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #0a130e;
+  --bg-raised: #0f1c14;
+  --surface: #102017;
+  --surface-2: #162a1e;
+  --surface-3: #1e3527;
+
+  --ink: #f1f5ed;
+  --ink-muted: #bdcbbc;
+  --ink-subtle: #91a393;
+
+  --line: rgb(201 224 198 / 0.14);
+  --line-strong: rgb(201 224 198 / 0.28);
+  --control-line: rgb(201 224 198 / 0.42);
+
+  --forest: #6fc493;
+  --forest-deep: #4fa778;
+  --forest-soft: #142a1c;
+  --sage: #9ab586;
+  --ochre: #e6b75c;
+  --ochre-soft: #33280f;
+  --soil: #c28e68;
+
+  --focus: #7bd3a4;
+  --danger: #f0a094;
+  --danger-soft: #381b17;
+  --danger-line: #80453b;
+  --success: #83d7a4;
+  --success-soft: #10291b;
+  --success-line: #2e6b47;
+  --warning: #e6b75c;
+  --warning-soft: #33280f;
+  --warning-line: #8a6a28;
+
+  --panel: #06150d;
+  --on-panel: #f1f5ed;
+  --on-panel-muted: #b9c9b7;
+  --on-panel-line: rgb(241 245 237 / 0.18);
+  --panel-card: #10251a;
+  --soft-panel: #16291d;
+
+  --image-frame: #1e3527;
+  --image-outline: rgb(230 245 225 / 0.12);
+  --image-caption: rgb(6 20 12 / 0.8);
+  --on-image: #f8fbf4;
+  --on-image-muted: #ded3b5;
+  --grid-line: rgb(111 196 147 / 0.06);
+
+  --shadow-soft: 0 1px 2px rgb(0 0 0 / 0.24), 0 28px 70px -52px rgb(0 0 0 / 0.7);
 }
 
 @theme inline {
@@ -78,10 +145,18 @@
   --color-success-line: var(--success-line);
   --color-warning: var(--warning);
   --color-warning-soft: var(--warning-soft);
+  --color-warning-line: var(--warning-line);
   --color-panel: var(--panel);
   --color-on-panel: var(--on-panel);
   --color-on-panel-muted: var(--on-panel-muted);
   --color-on-panel-line: var(--on-panel-line);
+  --color-panel-card: var(--panel-card);
+  --color-soft-panel: var(--soft-panel);
+  --color-image-frame: var(--image-frame);
+  --color-image-outline: var(--image-outline);
+  --color-image-caption: var(--image-caption);
+  --color-on-image: var(--on-image);
+  --color-on-image-muted: var(--on-image-muted);
   --font-sans: var(--font-geist);
   --font-mono: var(--font-plex-mono);
   --radius-xs: var(--radius-xs);
@@ -102,6 +177,7 @@
     scroll-behavior: smooth;
     scroll-padding-top: 88px;
     -webkit-text-size-adjust: 100%;
+    transition: background-color 180ms ease, color 180ms ease;
   }
 
   body {
@@ -111,6 +187,7 @@
     font-size: 1.0625rem;
     line-height: 1.6;
     text-rendering: optimizeLegibility;
+    transition: background-color 180ms ease, color 180ms ease;
   }
 
   h1,
@@ -213,8 +290,8 @@
 
   .grid-lines {
     background-image:
-      linear-gradient(to right, rgb(23 35 28 / 0.045) 1px, transparent 1px),
-      linear-gradient(to bottom, rgb(23 35 28 / 0.045) 1px, transparent 1px);
+      linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
     background-size: 72px 72px;
   }
 

@@ -10,7 +10,7 @@ export function Honesty() {
     <section className="section-space" aria-labelledby="honesty-title">
       <Container>
         <Reveal>
-          <div className="grid gap-10 border border-line-strong bg-[#e7efe0] px-7 py-12 md:grid-cols-[1fr_1fr] md:gap-16 md:px-12 md:py-16">
+          <div className="grid gap-10 border border-line-strong bg-soft-panel px-7 py-12 md:grid-cols-[1fr_1fr] md:gap-16 md:px-12 md:py-16">
             <div>
               <ShieldCheck size={24} aria-hidden="true" className="text-forest" />
               <p className="eyebrow mt-6">{home.honesty.eyebrow}</p>

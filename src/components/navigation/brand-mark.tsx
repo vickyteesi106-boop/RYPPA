@@ -14,7 +14,7 @@ export function BrandMark({
     <Link
       href={href}
       className={cn(
-        "inline-flex items-center gap-2.5 text-ink",
+        "inline-flex shrink-0 items-center gap-2.5 text-ink",
         light && "text-on-panel",
         className,
       )}

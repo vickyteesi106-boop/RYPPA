@@ -94,7 +94,7 @@ export function Hero() {
             {...item(0.25)}
             className="relative lg:self-stretch"
           >
-            <div className="relative aspect-[4/5] w-full overflow-hidden bg-surface-2 outline outline-1 -outline-offset-1 outline-black/10 sm:aspect-[5/4] lg:aspect-auto lg:min-h-[620px]">
+            <div className="relative aspect-[4/5] w-full overflow-hidden bg-image-frame outline outline-1 -outline-offset-1 outline-image-outline sm:aspect-[5/4] lg:aspect-auto lg:min-h-[620px]">
               <Image
                 src={home.hero.image}
                 alt={home.hero.imageAlt}
@@ -104,11 +104,11 @@ export function Hero() {
                 sizes="(max-width: 1023px) 100vw, 45vw"
                 className="object-cover object-center"
               />
-              <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 bg-[#1a2b1f]/72 px-5 py-5 sm:px-6">
-                <figcaption className="max-w-[18rem] text-sm leading-relaxed text-[#f6f1e6]">
+              <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 bg-image-caption px-5 py-5 sm:px-6">
+                <figcaption className="max-w-[18rem] text-sm leading-relaxed text-on-image">
                   {home.hero.imageCaption}
                 </figcaption>
-                <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#d6c9a8]">
+                <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-on-image-muted">
                   Field photograph
                 </span>
               </div>
