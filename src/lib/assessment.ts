@@ -2,7 +2,7 @@ import { z } from "zod";
 
 export const produceGroups = [
   {
-    label: "Let RYPA identify it",
+    label: "Let RYPPA identify it",
     options: [{ value: "auto", label: "Identify from the photograph" }],
   },
   {

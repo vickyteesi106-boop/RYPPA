@@ -6,8 +6,8 @@ import { SectionHeading } from "@/components/ui/section-heading";
 import { access } from "@/lib/pricing";
 
 export function Access({
-  title = "Try it, then choose how far you want to go.",
-  description = "No invented subscription prices and no checkout. RYPA Free is usable straight away; RYPA Custom is arranged with the team.",
+  title = "Choose how your team uses RYPPA.",
+  description = "RYPPA Free provides a limited number of assessments. RYPPA Custom is arranged with the team around your operation and workflow.",
 }: {
   title?: string;
   description?: string;
@@ -86,7 +86,7 @@ export function Access({
                 <CtaLink href={access.custom.href} variant="dark">
                   {access.custom.cta}
                 </CtaLink>
-                <p className="text-xs text-on-panel-muted">Tailored proposal, agreed separately.</p>
+                <p className="text-xs text-on-panel-muted">Scope and commercial terms discussed with the team.</p>
               </div>
             </article>
           </Reveal>

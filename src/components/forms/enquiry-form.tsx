@@ -86,7 +86,7 @@ export function EnquiryForm() {
           Your enquiry has been sent.
         </h2>
         <p className="mt-4 max-w-lg text-ink-muted">
-          The RYPA team will review what you have described and get back to you using the
+          The RYPPA team will review what you have described and get back to you using the
           contact method you chose. Requirements and commercial terms are discussed
           directly — there is no automated quote.
         </p>

@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* RYPA design tokens. Change the brand identity here, not in components. */
+/* RYPPA design tokens. Change the brand identity here, not in components. */
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
 :root {

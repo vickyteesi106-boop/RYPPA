@@ -1,9 +1,9 @@
 export const site = {
-  name: "RYPA",
-  legalName: "RYPA",
+  name: "RYPPA",
+  legalName: "RYPPA",
   tagline: "Agricultural intelligence, made legible.",
   description:
-    "RYPA uses AI to turn photographs of agricultural produce into clear, honest assessments of visible condition — with practical handling, storage and sorting guidance.",
+    "RYPPA uses AI to turn photographs of agricultural produce into clear, honest assessments of visible condition — with practical handling, storage and sorting guidance.",
   email: process.env.CONTACT_TO_EMAIL || "team@ryppa.com",
   url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
   paths: {

@@ -4,7 +4,7 @@ import { legal } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Terms of service",
-  description: "The terms that apply to using the RYPA platform and assessment results.",
+  description: "The terms that apply to using the RYPPA platform and assessment results.",
 };
 
 export default function TermsPage() {

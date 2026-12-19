@@ -8,7 +8,7 @@ import { solutions } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Solutions",
   description:
-    "How farmers, merchants, processors, exporters and aggregators can use RYPA's produce assessments.",
+    "How farmers, merchants, processors, exporters and aggregators can use RYPPA's produce assessments.",
 };
 
 export default function SolutionsPage() {

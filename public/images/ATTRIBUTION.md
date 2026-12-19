@@ -15,7 +15,7 @@ not AI-generated imagery or product screenshots.
 | `tomatoes-wooden-crate.jpg` | 7454556 | Mackinac Design | Tomatoes in a wooden market crate |
 | `crate-of-vegetables.jpg` | 6668155 | Kampus Production | A crate of fresh vegetables |
 
-Additional images provided by the client for the RYPA website:
+Additional images provided by the client for the RYPPA website:
 
 | File | Source | Description |
 | --- | --- | --- |

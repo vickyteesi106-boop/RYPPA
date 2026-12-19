@@ -4,7 +4,7 @@ import { legal } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Privacy policy",
-  description: "How RYPA handles photographs, enquiry details and the free-access cookie.",
+  description: "How RYPPA handles photographs, enquiry details and the free-access cookie.",
 };
 
 export default function PrivacyPage() {

@@ -2,7 +2,7 @@ import { createHmac, timingSafeEqual } from "node:crypto";
 import { cookies } from "next/headers";
 import { access } from "@/lib/pricing";
 
-export const USAGE_COOKIE = "rypa_usage_v1";
+export const USAGE_COOKIE = "RYPPA_usage_v1";
 const MAX_AGE_SECONDS = 60 * 60 * 24 * 30;
 
 type UsagePayload = { c: number; t: number };

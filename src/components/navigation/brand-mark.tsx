@@ -18,33 +18,22 @@ export function BrandMark({
         light && "text-on-panel",
         className,
       )}
-      aria-label="RYPA — home"
+      aria-label="RYPPA — home"
     >
       <svg
         aria-hidden="true"
-        viewBox="0 0 28 28"
+        viewBox="0 0 24 24"
         className="h-7 w-7 shrink-0"
-        fill="none"
+        fill="currentColor"
       >
-        <rect
-          x="1"
-          y="1"
-          width="26"
-          height="26"
-          stroke="currentColor"
-          strokeWidth="1.4"
-          opacity="0.55"
-        />
         <path
-          d="M7 19V9M12 19V12M17 19V7M22 19V14"
-          stroke="currentColor"
-          strokeWidth="1.8"
-          strokeLinecap="square"
+          fillRule="evenodd"
+          d="M4 3h5.2A4.3 4.3 0 0 1 9.2 11.6H6.4V21H4V3Zm2.4 2.2v4.2h2.8a2.1 2.1 0 1 0 0-4.2H6.4Zm4.6 2.2h5.2A4.3 4.3 0 0 1 16.2 16H13.4V21H11V7.4Zm2.4 2.2v4.2h2.8a2.1 2.1 0 1 0 0-4.2h-2.8Z"
+          clipRule="evenodd"
         />
-        <path d="M5 22H23" stroke="currentColor" strokeWidth="1.4" opacity="0.55" />
       </svg>
       <span className="text-[1.15rem] font-semibold tracking-[-0.055em]">
-        RYPA
+        RYPPA
       </span>
     </Link>
   );

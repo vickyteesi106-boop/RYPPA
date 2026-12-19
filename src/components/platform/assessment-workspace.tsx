@@ -145,9 +145,9 @@ export function AssessmentWorkspace({
           You have used the free assessments available here.
         </h2>
         <p className="mt-5 max-w-xl text-ink-muted">
-          RYPA Free includes {access.free.assessmentLimit} real AI assessments per browser.
+          RYPPA Free includes {access.free.assessmentLimit} real AI assessments per browser.
           More advanced access, including higher allowances and tailored reporting, is
-          available through RYPA Custom.
+          available through RYPPA Custom.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <CtaLink href={site.paths.contact} showArrow>
@@ -186,7 +186,7 @@ export function AssessmentWorkspace({
               01 / Produce category
             </label>
             <p className="mt-1.5 text-sm text-ink-muted">
-              Choose a category if you know it, or let RYPA identify it.
+              Choose a category if you know it, or let RYPPA identify it.
             </p>
             <select
               id="produce"
@@ -354,7 +354,7 @@ export function AssessmentWorkspace({
                   That was your last free assessment on this browser.
                 </p>
                 <p className="mt-2 text-sm text-ink-muted">
-                  Contact the team to discuss higher allowances through RYPA Custom.
+                  Contact the team to discuss higher allowances through RYPPA Custom.
                 </p>
                 <div className="mt-5">
                   <CtaLink href={site.paths.contact} variant="secondary">

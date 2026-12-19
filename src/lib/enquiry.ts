@@ -29,7 +29,7 @@ export async function sendEnquiry(input: EnquiryInput) {
   const smtpUser = process.env.SMTP_USER;
   const smtpPassword = process.env.SMTP_PASSWORD;
   const to = process.env.CONTACT_TO_EMAIL || "team@ryppa.com";
-  const from = process.env.EMAIL_FROM || "RYPA <team@ryppa.com>";
+  const from = process.env.EMAIL_FROM || "RYPPA <team@ryppa.com>";
   const host = process.env.SMTP_HOST || "smtp.zoho.com";
   const port = Number(process.env.SMTP_PORT || 465);
   const secure = process.env.SMTP_SECURE !== "false";
@@ -52,7 +52,7 @@ export async function sendEnquiry(input: EnquiryInput) {
   ] as const;
 
   const text = [
-    "New RYPA Custom enquiry",
+    "New RYPPA Custom enquiry",
     "",
     ...lines.map(([label, value]) => `${label}: ${value}`),
     "",
@@ -61,7 +61,7 @@ export async function sendEnquiry(input: EnquiryInput) {
   ].join("\n");
 
   const html = [
-    "<h2>New RYPA Custom enquiry</h2>",
+    "<h2>New RYPPA Custom enquiry</h2>",
     "<ul>",
     ...lines.map(
       ([label, value]) =>
@@ -87,7 +87,7 @@ export async function sendEnquiry(input: EnquiryInput) {
       from,
       to: [to],
       replyTo: input.workEmail,
-      subject: `RYPA Custom enquiry — ${input.organisation}`,
+      subject: `RYPPA Custom enquiry — ${input.organisation}`,
       text,
       html,
     });

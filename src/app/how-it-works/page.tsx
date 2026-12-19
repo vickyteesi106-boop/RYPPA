@@ -8,7 +8,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "How it works",
   description:
-    "See what you provide, what RYPA's AI analyses and what you receive in a produce assessment.",
+    "See what you provide, what RYPPA's AI analyses and what you receive in a produce assessment.",
 };
 
 export default function HowItWorksPage() {

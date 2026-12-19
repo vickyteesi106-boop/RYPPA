@@ -1,4 +1,4 @@
-# RYPA
+# RYPPA
 
 AI-powered agricultural produce assessment. Next.js App Router, TypeScript, Tailwind CSS v4, Motion and Lucide.
 
@@ -33,7 +33,7 @@ Required server-side variables:
 
 ## Free allowance
 
-RYPA Free allows a configurable number of assessments per browser (`access.free.assessmentLimit`).
+RYPPA Free allows a configurable number of assessments per browser (`access.free.assessmentLimit`).
 The count is stored in an HMAC-signed, HTTP-only cookie and is only incremented after a
 successful assessment. It is server-enforced, but clearing cookies or using another
 browser resets it. Reliable per-person enforcement would require persistent storage and

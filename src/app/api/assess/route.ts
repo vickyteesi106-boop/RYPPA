@@ -63,7 +63,7 @@ export async function POST(request: Request) {
         {
           code: "limit",
           error:
-            "You have reached the free assessment allowance. RYPA Custom offers higher allowances.",
+            "You have reached the free assessment allowance. RYPPA Custom offers higher allowances.",
         },
         403,
       );

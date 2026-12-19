@@ -4,9 +4,9 @@ import { Container } from "@/components/ui/container";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Contact the Team — RYPA Custom",
+  title: "Contact the Team — RYPPA Custom",
   description:
-    "Tell the RYPA team what you need. Custom-plan enquiries are reviewed individually and answered directly.",
+    "Tell the RYPPA team what you need. Custom-plan enquiries are reviewed individually and answered directly.",
 };
 
 const steps = [
@@ -37,7 +37,7 @@ export default function ContactPage() {
             Tell us what your operation needs.
           </h1>
           <p className="subtitle mt-5 max-w-2xl text-ink-muted">
-            RYPA Custom is arranged directly with the team. There is no published price
+            RYPPA Custom is arranged directly with the team. There is no published price
             or checkout — we discuss requirements first and provide a tailored proposal.
           </p>
         </Container>
@@ -82,7 +82,7 @@ export default function ContactPage() {
               </div>
 
               <p className="text-xs leading-relaxed text-ink-subtle">
-                RYPA Custom may include higher assessment allowances, advanced reports,
+                RYPPA Custom may include higher assessment allowances, advanced reports,
                 batch workflows, custom reporting and dedicated onboarding. Availability
                 is discussed with the team.
               </p>
