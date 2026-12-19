@@ -56,7 +56,8 @@ export const footerGroups: Array<{ title: string; links: NavItem[] }> = [
 ];
 
 export const images = {
-  hero: "/images/market-tomato-sorting.jpg",
+  hero: "/images/fresh-produce-display.png",
+  assortment: "/images/fresh-veggie-assortment.png",
   qualityLine: "/images/tomato-quality-line.jpg",
   harvest: "/images/sweet-potato-harvest.jpg",
   tomatoes: "/images/heirloom-tomatoes.jpg",

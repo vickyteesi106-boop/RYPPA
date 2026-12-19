@@ -5,7 +5,7 @@ import { home } from "@/lib/content";
 
 export function Capabilities() {
   return (
-    <section className="section-space" aria-labelledby="capabilities-title">
+    <section className="section-space bg-surface-2/35" aria-labelledby="capabilities-title">
       <Container>
         <Reveal>
           <SectionHeading

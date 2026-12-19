@@ -7,9 +7,9 @@ export type ButtonVariant = "primary" | "secondary" | "dark" | "quiet";
 
 const variants: Record<ButtonVariant, string> = {
   primary:
-    "border border-forest bg-forest text-bg hover:bg-forest-deep hover:border-forest-deep",
+    "border border-forest bg-forest text-[#f6f1e6] hover:bg-forest-deep hover:border-forest-deep",
   secondary:
-    "border border-line-strong bg-transparent text-ink hover:border-forest hover:bg-forest-soft",
+    "border border-line-strong bg-bg-raised text-ink hover:border-forest hover:bg-forest-soft",
   dark: "border border-on-panel-line bg-transparent text-on-panel hover:bg-on-panel hover:text-panel",
   quiet:
     "border border-transparent bg-transparent text-forest hover:border-line-strong hover:bg-forest-soft",

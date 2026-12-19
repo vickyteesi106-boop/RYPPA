@@ -2,28 +2,29 @@
 
 /* RYPA design tokens. Change the brand identity here, not in components. */
 :root {
-  --bg: #f4f3ed;
-  --bg-raised: #faf9f4;
-  --surface: #ffffff;
-  --surface-2: #edeEE6;
-  --surface-3: #e1e5d9;
+  --bg: #f3eee2;
+  --bg-raised: #faf6ee;
+  --surface: #fffaf1;
+  --surface-2: #ebe2cf;
+  --surface-3: #ddd0b3;
 
-  --ink: #17231c;
-  --ink-muted: #526157;
-  --ink-subtle: #6c7a6f;
+  --ink: #1a2b1f;
+  --ink-muted: #4b5e4d;
+  --ink-subtle: #687767;
 
-  --line: rgb(23 35 28 / 0.14);
-  --line-strong: rgb(23 35 28 / 0.3);
-  --control-line: rgb(23 35 28 / 0.42);
+  --line: rgb(45 58 38 / 0.18);
+  --line-strong: rgb(45 58 38 / 0.36);
+  --control-line: rgb(45 58 38 / 0.46);
 
-  --forest: #173d2b;
-  --forest-deep: #102c1f;
-  --forest-soft: #e4ede4;
-  --sage: #6f8a6a;
-  --ochre: #b5873a;
-  --ochre-soft: #f5ebd8;
+  --forest: #1f5a35;
+  --forest-deep: #143d25;
+  --forest-soft: #dde9d8;
+  --sage: #6f8a58;
+  --ochre: #d39a2a;
+  --ochre-soft: #f7e8c8;
+  --soil: #7a4b2f;
 
-  --focus: #2f6b4f;
+  --focus: #2a7a52;
   --danger: #9b3b2e;
   --danger-soft: #f8e9e5;
   --danger-line: #e3b9b1;
@@ -33,17 +34,17 @@
   --warning: #8a5a00;
   --warning-soft: #fbf1dc;
 
-  --panel: #122a1f;
-  --on-panel: #f4f3ed;
-  --on-panel-muted: #b7c6b8;
-  --on-panel-line: rgb(244 243 237 / 0.18);
+  --panel: #163a26;
+  --on-panel: #f6f1e6;
+  --on-panel-muted: #c9d6bf;
+  --on-panel-line: rgb(246 241 230 / 0.2);
 
   --radius-xs: 2px;
   --radius-sm: 4px;
   --radius-md: 6px;
   --radius-lg: 10px;
 
-  --shadow-soft: 0 1px 2px rgb(23 35 28 / 0.05), 0 28px 70px -52px rgb(23 35 28 / 0.45);
+  --shadow-soft: 0 1px 2px rgb(26 43 31 / 0.06), 0 28px 70px -52px rgb(26 43 31 / 0.42);
 
   --container: 1320px;
   --gutter: 24px;

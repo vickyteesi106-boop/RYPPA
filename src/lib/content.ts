@@ -10,9 +10,8 @@ export const home = {
     secondaryCta: "See how it works",
     note: "Real AI assessment. No payment needed to try RYPA Free.",
     image: images.hero,
-    imageAlt:
-      "Two people sorting tomatoes in wooden crates at an outdoor produce market",
-    imageCaption: "Produce sorting at an outdoor market",
+    imageAlt: "Fresh produce arranged for display",
+    imageCaption: "Fresh produce, ready for assessment",
   },
   problem: {
     eyebrow: "THE PROBLEM",
@@ -35,8 +34,8 @@ export const home = {
         detail: "Sort, store, sell or inspect — the right call depends on what is actually there.",
       },
     ],
-    image: images.qualityLine,
-    imageAlt: "Workers sorting tomatoes on a produce quality-control line",
+    image: images.assortment,
+    imageAlt: "An assortment of fresh vegetables",
   },
   capabilities: {
     eyebrow: "WHAT RYPA DOES",
@@ -101,9 +100,9 @@ export const home = {
       },
     ],
     cta: "Open the platform",
-    image: images.tomatoes,
-    imageAlt: "Boxes of heirloom tomatoes at a market",
-    imageCaption: "The assessment starts with an ordinary photograph",
+    image: images.assortment,
+    imageAlt: "An assortment of fresh vegetables",
+    imageCaption: "A clear photograph is the starting point",
   },
   applications: {
     eyebrow: "BUILT FOR THE PRODUCE CHAIN",
@@ -184,8 +183,8 @@ export const howItWorks = {
     "It cannot provide laboratory results, guaranteed shelf-life or numerical quality scores.",
     "It does not replace qualified inspection where that is required.",
   ],
-  image: images.harvest,
-  imageAlt: "Sweet potatoes being placed into a wooden crate during harvest",
+  image: images.assortment,
+  imageAlt: "An assortment of fresh vegetables",
   cta: "Try an assessment",
 } as const;
 
@@ -213,7 +212,7 @@ export const solutions = {
       cta: "Discuss RYPA Custom",
       href: "/contact",
       image: images.hero,
-      imageAlt: "Tomatoes being sorted by hand at an outdoor market",
+      imageAlt: "Fresh produce arranged for display",
     },
     {
       title: "Food processors",

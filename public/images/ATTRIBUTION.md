@@ -15,4 +15,11 @@ not AI-generated imagery or product screenshots.
 | `tomatoes-wooden-crate.jpg` | 7454556 | Mackinac Design | Tomatoes in a wooden market crate |
 | `crate-of-vegetables.jpg` | 6668155 | Kampus Production | A crate of fresh vegetables |
 
+Additional images provided by the client for the RYPA website:
+
+| File | Source | Description |
+| --- | --- | --- |
+| `fresh-produce-display.png` | Client-provided asset | Fresh produce display used in hero/solutions imagery |
+| `fresh-veggie-assortment.png` | Client-provided asset | Fresh vegetable assortment used across section imagery |
+
 Source pattern: `https://www.pexels.com/photo/<slug>-<id>/`

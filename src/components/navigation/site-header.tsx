@@ -37,8 +37,8 @@ export function SiteHeader() {
       className={cn(
         "sticky top-0 z-50 border-b transition-colors duration-200",
         scrolled || open
-          ? "border-line bg-bg-raised"
-          : "border-transparent bg-transparent",
+          ? "border-line bg-bg-raised/98"
+          : "border-transparent bg-bg/80",
       )}
     >
       <div className="container-page flex h-[72px] items-center justify-between gap-6">

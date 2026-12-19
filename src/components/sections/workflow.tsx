@@ -48,7 +48,7 @@ export function Workflow() {
           </Reveal>
 
           <Reveal delay={0.1}>
-            <div className="border border-on-panel-line bg-[#183527] p-5 sm:p-7">
+            <div className="border border-on-panel-line bg-[#1b3f2b] p-5 sm:p-7">
               <div className="flex items-center justify-between border-b border-on-panel-line pb-5">
                 <div className="flex items-center gap-2">
                   <ScanLine size={17} aria-hidden="true" />
@@ -88,13 +88,13 @@ export function Workflow() {
               </div>
 
               <figure className="mt-7 border-t border-on-panel-line pt-6">
-                <div className="relative aspect-[16/7] w-full overflow-hidden bg-[#0e2118]">
+                <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#102a1d] outline outline-1 -outline-offset-1 outline-white/10 sm:aspect-[16/8]">
                   <Image
                     src={home.workflow.image}
                     alt={home.workflow.imageAlt}
                     fill
                     sizes="(max-width: 1023px) 100vw, 45vw"
-                    className="object-cover opacity-85"
+                    className="object-cover object-center"
                   />
                 </div>
                 <figcaption className="mt-3 text-xs text-on-panel-muted">

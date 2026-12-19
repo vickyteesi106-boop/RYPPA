@@ -22,13 +22,13 @@ export function Problem() {
           </Reveal>
 
           <Reveal delay={0.08}>
-            <figure className="relative aspect-[16/11] w-full overflow-hidden bg-forest-soft">
+            <figure className="relative aspect-[4/5] w-full overflow-hidden bg-surface-2 outline outline-1 -outline-offset-1 outline-black/10 sm:aspect-[5/4] lg:aspect-[4/5]">
               <Image
                 src={home.problem.image}
                 alt={home.problem.imageAlt}
                 fill
                 sizes="(max-width: 1023px) 100vw, 45vw"
-                className="object-cover"
+                className="object-cover object-center"
               />
             </figure>
           </Reveal>

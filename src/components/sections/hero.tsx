@@ -23,9 +23,9 @@ export function Hero() {
         };
 
   return (
-    <section className="relative overflow-hidden border-b border-line" aria-labelledby="hero-title">
+    <section className="relative overflow-hidden border-b border-line bg-bg-raised" aria-labelledby="hero-title">
       <Container className="relative">
-        <div className="grid gap-12 py-14 md:py-20 lg:min-h-[640px] lg:grid-cols-[1.08fr_0.92fr] lg:items-center lg:gap-16 lg:py-16">
+        <div className="grid gap-12 py-14 md:py-20 lg:min-h-[700px] lg:grid-cols-[0.95fr_1.05fr] lg:items-end lg:gap-16 lg:py-20">
           <div className="max-w-2xl">
             <motion.div {...item(0.05)} className="flex items-center gap-3">
               <span aria-hidden="true" className="h-px w-8 bg-ochre" />
@@ -70,13 +70,31 @@ export function Hero() {
             >
               {home.hero.note}
             </motion.p>
+
+            <motion.div
+              {...item(0.43)}
+              className="mt-10 grid gap-4 border-t border-line pt-6 sm:grid-cols-3"
+            >
+              {[
+                { label: "Input", value: "A produce photograph" },
+                { label: "Output", value: "Visible-condition assessment" },
+                { label: "Standard", value: "Clear limits, no false certainty" },
+              ].map((item) => (
+                <div key={item.label}>
+                  <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-ink-subtle">
+                    {item.label}
+                  </p>
+                  <p className="mt-2 text-sm leading-relaxed text-ink">{item.value}</p>
+                </div>
+              ))}
+            </motion.div>
           </div>
 
           <motion.figure
             {...item(0.25)}
-            className="relative lg:self-stretch lg:min-h-[520px]"
+            className="relative lg:self-stretch"
           >
-            <div className="relative aspect-[4/3] w-full overflow-hidden bg-forest-soft lg:absolute lg:inset-0 lg:aspect-auto">
+            <div className="relative aspect-[4/5] w-full overflow-hidden bg-surface-2 outline outline-1 -outline-offset-1 outline-black/10 sm:aspect-[5/4] lg:aspect-auto lg:min-h-[620px]">
               <Image
                 src={home.hero.image}
                 alt={home.hero.imageAlt}
@@ -84,14 +102,14 @@ export function Hero() {
                 loading="eager"
                 fetchPriority="high"
                 sizes="(max-width: 1023px) 100vw, 45vw"
-                className="object-cover"
+                className="object-cover object-center"
               />
-              <div className="absolute inset-x-0 bottom-0 flex items-center justify-between gap-4 bg-black/60 px-5 pb-5 pt-5">
-                <figcaption className="text-sm text-white">
+              <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 bg-[#1a2b1f]/72 px-5 py-5 sm:px-6">
+                <figcaption className="max-w-[18rem] text-sm leading-relaxed text-[#f6f1e6]">
                   {home.hero.imageCaption}
                 </figcaption>
-                <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-white/80">
-                  Photograph
+                <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#d6c9a8]">
+                  Field photograph
                 </span>
               </div>
             </div>
