@@ -1,5 +1,4 @@
-import { createTransport } from "nodemailer";
-import type { EnquiryInput } from "@/lib/enquiry-schema";
+﻿import type { EnquiryInput } from "@/lib/enquiry-schema";
 
 export class EnquiryError extends Error {
   readonly code: "config" | "unavailable";
@@ -26,15 +25,11 @@ function escapeHtml(value: string) {
 }
 
 export async function sendEnquiry(input: EnquiryInput) {
-  const smtpUser = process.env.SMTP_USER;
-  const smtpPassword = process.env.SMTP_PASSWORD;
+  const apiKey = process.env.RESEND_API_KEY;
   const to = process.env.CONTACT_TO_EMAIL || "team@ryppa.com";
-  const from = process.env.EMAIL_FROM || "RYPPA <team@ryppa.com>";
-  const host = process.env.SMTP_HOST || "smtp.zoho.com";
-  const port = Number(process.env.SMTP_PORT || 465);
-  const secure = process.env.SMTP_SECURE !== "false";
+  const from = process.env.EMAIL_FROM || "RYPPA <onboarding@resend.dev>";
 
-  if (!smtpUser || !smtpPassword || !Number.isFinite(port)) {
+  if (!apiKey) {
     throw new EnquiryError(
       "config",
       "The enquiry service is not configured yet. Please email us directly.",
@@ -72,30 +67,39 @@ export async function sendEnquiry(input: EnquiryInput) {
     `<p>${escapeHtml(input.requirements).replace(/\n/g, "<br>")}</p>`,
   ].join("");
 
-  const transporter = createTransport({
-    host,
-    port,
-    secure,
-    auth: { user: smtpUser, pass: smtpPassword },
-    connectionTimeout: 10_000,
-    greetingTimeout: 10_000,
-    socketTimeout: 20_000,
-  });
+  let response: Response;
 
   try {
-    await transporter.sendMail({
-      from,
-      to: [to],
-      replyTo: input.workEmail,
-      subject: `RYPPA Custom enquiry — ${input.organisation}`,
-      text,
-      html,
+    response = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${apiKey}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        from,
+        to: [to],
+        reply_to: input.workEmail,
+        subject: `RYPPA Custom enquiry — ${input.organisation}`,
+        text,
+        html,
+      }),
+      cache: "no-store",
+      signal: AbortSignal.timeout(15_000),
     });
   } catch (error) {
     console.error(
       "Enquiry delivery failed.",
-      error instanceof Error ? error.message : "Unknown SMTP error.",
+      error instanceof Error ? error.message : "Unknown delivery error.",
     );
+    throw new EnquiryError(
+      "unavailable",
+      "We could not send your enquiry. Please try again or email us directly.",
+    );
+  }
+
+  if (!response.ok) {
+    console.error(`Enquiry delivery failed with status ${response.status}.`);
     throw new EnquiryError(
       "unavailable",
       "We could not send your enquiry. Please try again or email us directly.",

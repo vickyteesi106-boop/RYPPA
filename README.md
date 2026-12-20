@@ -13,13 +13,9 @@ Required server-side variables:
 - `GEMINI_API_KEY` — Google Gemini API key. Never use a `NEXT_PUBLIC_` prefix.
 - `GEMINI_MODEL` — defaults to `gemini-3.5-flash-lite`.
 - `USAGE_SIGNING_SECRET` — long random string used to sign the free-assessment cookie.
-- `SMTP_USER` — Zoho mailbox used to send enquiry emails.
-- `SMTP_PASSWORD` — Zoho app password for that mailbox. Without SMTP credentials the form returns a clear configuration error; it never reports a fake success.
-- `SMTP_HOST` — defaults to `smtp.zoho.com`.
-- `SMTP_PORT` — defaults to `465`.
-- `SMTP_SECURE` — defaults to `true`; set to `false` only when using STARTTLS on port 587.
+- `RESEND_API_KEY` — Resend API key for enquiry delivery. Without it the form returns a clear configuration error; it never reports a fake success.
 - `CONTACT_TO_EMAIL` — enquiry recipient (defaults to `team@ryppa.com`).
-- `EMAIL_FROM` — visible sender, normally the same Zoho mailbox.
+- `EMAIL_FROM` — visible sender for Resend (for example `RYPPA <onboarding@resend.dev>` until your domain is verified).
 - `NEXT_PUBLIC_SITE_URL` — used for metadata, sitemap and robots; set this to the deployed Vercel URL.
 
 ## Structure
@@ -55,7 +51,7 @@ See `public/images/ATTRIBUTION.md`. All images are licensed Pexels photographs.
 2. In Vercel, choose **Add New... → Project** and import that repository.
 3. Keep the default Next.js build settings.
 4. Add the environment variables from `.env.example` under **Project Settings → Environment Variables**.
-5. Set `NEXT_PUBLIC_SITE_URL` to the final Vercel domain, for example `https://ryppa.vercel.app`.
+5. Set `NEXT_PUBLIC_SITE_URL` to the final Vercel domain, for example `https://ryppa.com`.
 6. Deploy, then test `/platform` and submit a real enquiry from `/contact`.
 
 Do not add secrets to the repository. Set them only in Vercel and in local `.env.local`.
